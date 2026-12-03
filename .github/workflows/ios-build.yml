@@ -111,7 +111,6 @@ jobs:
           ls -lh output/MotoPod-unsigned.ipa
 
       - name: Optional Signed IPA (runs when Apple Developer Secrets are provided)
-        if: ${{ secrets.BUILD_CERTIFICATE_BASE64 != '' && secrets.PROVISIONING_PROFILE_BASE64 != '' }}
         working-directory: ios-app
         env:
           BUILD_CERTIFICATE_BASE64: ${{ secrets.BUILD_CERTIFICATE_BASE64 }}
@@ -121,6 +120,11 @@ jobs:
           EXPORT_METHOD: ${{ vars.IOS_EXPORT_METHOD || 'ad-hoc' }}
         run: |
           set -euo pipefail
+          if [ -z "${BUILD_CERTIFICATE_BASE64}" ] || [ -z "${PROVISIONING_PROFILE_BASE64}" ]; then
+            echo "Apple Developer signing secrets not configured; skipping signed IPA step (unsigned IPA is already built)."
+            exit 0
+          fi
+
           CERT_PATH="$RUNNER_TEMP/cert.p12"
           PROFILE_PATH="$RUNNER_TEMP/profile.mobileprovision"
           KEYCHAIN_PATH="$RUNNER_TEMP/app-signing.keychain-db"
@@ -153,7 +157,7 @@ jobs:
             PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" \
             CODE_SIGN_STYLE=Manual
 
-          cat > "$RUNNER_TEMP/ExportOptions.plist" <<EOF
+          sed 's/^          //' > "$RUNNER_TEMP/ExportOptions.plist" <<EOF
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0">
