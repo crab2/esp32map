@@ -1,0 +1,12 @@
+[
+  {
+    "file": "esp32-enclosure-STL.zip",
+    "bytes": 489597,
+    "sha256": "2cfbec6e2bc5c37783e6d48148c5e9af61854a6ac59993aefb36b53331ba17aa"
+  },
+  {
+    "file": "esp32-enclosure-design-pack.zip",
+    "bytes": 14674768,
+    "sha256": "5dacbba3f3a300fb5bdd15304c42b50d64e97d31705f9d9d952e8ae3b287636f"
+  }
+]

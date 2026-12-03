@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<defs><marker id="a" markerWidth="4" markerHeight="4" refX="2" refY="2" orient="auto-start-reverse"><path d="M4 0 L0 2 L4 4" fill="none" stroke="#334155" stroke-width=".4"/></marker></defs>
+<style>text{font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#142735} .part{fill:#edf1f3;stroke:#182d3e;stroke-width:.35} .thin{fill:none;stroke:#728190;stroke-width:.22} .dim{fill:none;stroke:#334155;stroke-width:.22;marker-start:url(#a);marker-end:url(#a)}</style>
+<rect width="297" height="210" fill="white"/>
+<rect x="6" y="6" width="285" height="198" fill="none" stroke="#142735" stroke-width=".4"/>
+<text x="12" y="16" font-size="6" text-anchor="start">ESP32-S3-LCD-1.85  磁吸电池外壳</text>
+<text x="285" y="15" font-size="3.2" text-anchor="end">REV A / 2026-10-28 / mm</text>
+<text x="12" y="23" font-size="3.1" text-anchor="start">试装图 · 主体 Ø68 × 30.8 · 电池最大包络 36×22×14 · 20 mm 为支架球头尺寸</text>
+<circle cx="49" cy="68" r="34" fill="#e7ecef" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="49" cy="68" r="23.2" fill="#112c3a" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="49" cy="68" r="22.84" fill="#173f49" stroke="#22a3aa" stroke-width="0.15"/>
+<circle cx="71.06173157302028" cy="45.93826842697972" r="2.5" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="71.06173157302028" cy="45.93826842697972" r="1.4" fill="none" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="26.938268426979718" cy="45.93826842697972" r="2.5" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="26.938268426979718" cy="45.93826842697972" r="1.4" fill="none" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="26.93826842697971" cy="90.06173157302028" r="2.5" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="26.93826842697971" cy="90.06173157302028" r="1.4" fill="none" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="71.06173157302028" cy="90.0617315730203" r="2.5" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="71.06173157302028" cy="90.0617315730203" r="1.4" fill="none" stroke="#182d3e" stroke-width="0.3"/>
+<rect x="8.5" y="63.5" width="7" height="9" fill="#edf1f3" stroke="#182d3e" stroke-width=".25"/>
+<circle cx="12.5" cy="68" r="1.7" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<path class="dim" d="M15,31 L83,31"/>
+<path class="thin" d="M15,30 L15,36"/>
+<path class="thin" d="M83,30 L83,36"/>
+<text x="49" y="29" font-size="3.3" text-anchor="middle">Ø68</text>
+<text x="49" y="109" font-size="3.4" text-anchor="middle">A  正面 / 开窗 Ø46.4</text>
+<text x="49" y="115" font-size="2.8" text-anchor="middle">屏座 Ø48.8＋下侧让位；显示区 Ø45.68</text>
+<circle cx="145" cy="68" r="34" fill="#edf1f3" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="145" cy="68" r="26" fill="none" stroke="#8fa5b3" stroke-width="0.16"/>
+<circle cx="170.77756639571908" cy="64.60631900227865" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="169.02086784529345" cy="58.05023075850767" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="165.62718684757212" cy="52.17220284577326" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="160.82779715422674" cy="47.37281315242788" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="154.94976924149233" cy="43.97913215470655" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="148.39368099772133" cy="42.22243360428093" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="141.60631900227867" cy="42.22243360428093" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="135.05023075850767" cy="43.97913215470655" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="129.17220284577326" cy="47.37281315242788" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="124.37281315242788" cy="52.172202845773256" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="120.97913215470655" cy="58.05023075850767" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="119.22243360428092" cy="64.60631900227865" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="119.22243360428092" cy="71.39368099772133" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="120.97913215470655" cy="77.94976924149233" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="124.37281315242788" cy="83.82779715422674" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="129.17220284577326" cy="88.6271868475721" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="135.05023075850767" cy="92.02086784529345" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="141.60631900227867" cy="93.77756639571908" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="148.39368099772133" cy="93.77756639571908" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="154.94976924149233" cy="92.02086784529345" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="160.82779715422674" cy="88.62718684757212" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="165.62718684757212" cy="83.82779715422674" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="169.02086784529345" cy="77.94976924149233" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="170.77756639571908" cy="71.39368099772135" r="2.75" fill="#d6e3e8" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="167.0617315730203" cy="45.93826842697972" r="1.4" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="122.93826842697972" cy="45.93826842697972" r="1.4" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="122.9382684269797" cy="90.06173157302028" r="1.4" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<circle cx="167.06173157302027" cy="90.0617315730203" r="1.4" fill="white" stroke="#182d3e" stroke-width="0.3"/>
+<text x="145" y="109" font-size="3.4" text-anchor="middle">B  磁铁托盘内侧</text>
+<text x="145" y="115" font-size="3" text-anchor="middle">24 × Ø5.5 孔，深 1.2；底皮 0.6</text>
+<text x="145" y="121" font-size="2.7" text-anchor="middle">磁铁 Ø5×1；阵列节圆 Ø52（待支架试配）</text>
+<rect x="207" y="60.2" width="68" height="30.8" fill="#dbe2e7" stroke="#182d3e" stroke-width=".25"/>
+<rect x="209.4" y="63.2" width="63.2" height="23.0" fill="white" stroke="#182d3e" stroke-width=".25"/>
+<rect x="207" y="89.2" width="68" height="1.8" fill="#8397a8" stroke="#182d3e" stroke-width=".25"/>
+<rect x="207.25" y="88.4" width="67.5" height="0.8" fill="#f1c45c" stroke="#182d3e" stroke-width=".25"/>
+<rect x="216.96" y="61.7" width="48.08" height="2.75" fill="#173f49" stroke="#182d3e" stroke-width=".25"/>
+<rect x="217.05" y="64.6" width="47.9" height="1.6" fill="#397b77" stroke="#182d3e" stroke-width=".25"/>
+<rect x="230" y="71.7" width="22" height="14" fill="#f3c065" stroke="#182d3e" stroke-width=".25"/>
+<path class="dim" d="M278,60.2 L278,91"/>
+<path class="thin" d="M275,60.2 L280,60.2"/>
+<path class="thin" d="M275,91 L280,91"/>
+<text x="281" y="75.6" font-size="3.0" text-anchor="start">30.8</text>
+<text x="241" y="109" font-size="3.4" text-anchor="middle">C  装配示意截面</text>
+<text x="241" y="115" font-size="2.9" text-anchor="middle">电池包络：36(Y) × 22(X) × 14(Z)</text>
+<text x="241" y="121" font-size="2.8" text-anchor="middle">USB 朝 -Y，三个按键探孔朝 +X</text>
+<path class="thin" d="M12,128 L285,128"/>
+<text x="12" y="136" font-size="3.8" text-anchor="start">装配要点</text>
+<text x="12" y="144" font-size="3" text-anchor="start">1  磁铁从托盘内侧装入，0.8 mm 压盖机械封闭；不要先把全部磁铁粘死。</text>
+<text x="12" y="151" font-size="3" text-anchor="start">2  先将磁铁直接放在实际支架上核对极性与位置，再测试隔 0.6 mm 打印底皮后的保持力。</text>
+<text x="12" y="158" font-size="3" text-anchor="start">3  板卡：3×M2×20；前框/后盖：各4×M2.5×6沉头；8×M2.5热熔螺母（外径3.4、长4，先试孔）。</text>
+<text x="12" y="165" font-size="3" text-anchor="start">4  电池用0.5 mm绝缘软垫与薄绑带固定；XH2.54转MX1.25，插头/转接线空间需实际试配。</text>
+<text x="12" y="172" font-size="3" text-anchor="start">5  磁孔试片从左至右为 Ø5.20 / Ø5.35 / Ø5.50 / Ø5.65；先打试片校准，不要整体缩放 STL。</text>
+<text x="12" y="179" font-size="3" text-anchor="start">6  开发板STEP头标TOUCH：先核对真实非触控板、排线及M2柱。侧孔开放，未做防水或骑行保持验证。</text>
+<path class="thin" d="M12,186 L285,186"/>
+<text x="12" y="194" font-size="3" text-anchor="start">装配与尺寸示意，非量产公差图。SVG 使用 mm 单位，A4 横向按 100% 打印。</text>
+<text x="285" y="200" font-size="2.8" text-anchor="end">源参数：parameters.json</text>
+</svg>

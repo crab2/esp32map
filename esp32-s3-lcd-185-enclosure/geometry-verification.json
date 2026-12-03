@@ -1,0 +1,374 @@
+{
+  "units": "mm",
+  "method": "Independent NumPy STL topology check and OpenCascade STEP booleans/distances; does not execute the authoring script.",
+  "revision": "A-fit-prototype",
+  "mesh_vertex_weld_tolerance_mm": 1e-05,
+  "positive_intersection_threshold_mm3": 0.01,
+  "files": {
+    "geometry\\stl\\fit_coupon.stl": {
+      "bytes": 84684,
+      "sha256": "eee9726ccf24716d018f186b8b05e61591bfdfc8362734277c9e983a218b213a"
+    },
+    "geometry\\stl\\front_bezel.stl": {
+      "bytes": 320584,
+      "sha256": "4d3d10fda8c0a3b91108d32c37fb6d7359b22c2d416e3aadcf20165c3d5f677d"
+    },
+    "geometry\\stl\\magnet_retainer.stl": {
+      "bytes": 105684,
+      "sha256": "d91939273153cded8071081c1b5e6b66205b1693a125edb2912a3ec2e82f8a6c"
+    },
+    "geometry\\stl\\magnet_tray.stl": {
+      "bytes": 723984,
+      "sha256": "51d17ea4685e0da3d12a6f2b3741cc9426ac8325fce1ec79d7b5039c350fb83d"
+    },
+    "geometry\\stl\\main_body.stl": {
+      "bytes": 657684,
+      "sha256": "30f4166c898867d04aa71e86064074faf6182966ba5447d6be8a618673ef5f5b"
+    },
+    "geometry\\stl\\screen_gasket.stl": {
+      "bytes": 42084,
+      "sha256": "8e832f95204f424af6bcca0baa77369c3324744f89b13a4392cd19ed9b4618a4"
+    },
+    "geometry\\step\\main_body.step": {
+      "bytes": 596434,
+      "sha256": "53901da440139417a5ff7bf903ddf48872c2612810528687cec4423909d44d7b"
+    },
+    "geometry\\step\\front_bezel.step": {
+      "bytes": 189347,
+      "sha256": "1a2968477d9c4dc3a5469c768eea08b610a7af3ea5a3c7bdd955278e7d2190be"
+    },
+    "geometry\\step\\magnet_tray.step": {
+      "bytes": 163946,
+      "sha256": "faf070ab8a50309aea96aa655ad947eeeb9ab78bccfc14fddad6d7606a48e689"
+    },
+    "geometry\\step\\magnet_retainer.step": {
+      "bytes": 20905,
+      "sha256": "35c87e4d400a4f92db28955bbefce887fcd1443377563916442777a198cea28f"
+    },
+    "geometry\\step\\screen_gasket.step": {
+      "bytes": 9350,
+      "sha256": "a47ec018a638b98283d81ed3d453e7e18b583c0448324e3cde18c2e7980df1d3"
+    },
+    "geometry\\step\\fit_coupon.step": {
+      "bytes": 30793,
+      "sha256": "2ad0ec6b480d8b5000a18db219f136f3eb793e00c91747e976006d0c32dfdc1f"
+    }
+  },
+  "print_meshes": {
+    "fit_coupon": {
+      "triangles": 1692,
+      "welded_vertices": 848,
+      "unique_edges": 2538,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_edge_coordinates_mm": [],
+      "inconsistently_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "nonmanifold_vertices_by_link_cycle": 0,
+      "nonmanifold_vertex_coordinates_mm": [],
+      "connected_components_by_shared_edges": 1,
+      "component_triangle_counts": [
+        1692
+      ],
+      "minimum_triangle_area_mm2": 0.0007235360176309769,
+      "signed_volume_mm3": 1098.6093707246307,
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          48.0,
+          14.0,
+          1.7999999523162842
+        ],
+        "size": [
+          48.0,
+          14.0,
+          1.7999999523162842
+        ]
+      },
+      "euler_characteristic": 2,
+      "closed_oriented_manifold": true,
+      "passes_print_mesh_checks": true
+    },
+    "front_bezel": {
+      "triangles": 6410,
+      "welded_vertices": 3197,
+      "unique_edges": 9615,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_edge_coordinates_mm": [],
+      "inconsistently_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "nonmanifold_vertices_by_link_cycle": 0,
+      "nonmanifold_vertex_coordinates_mm": [],
+      "connected_components_by_shared_edges": 1,
+      "component_triangle_counts": [
+        6410
+      ],
+      "minimum_triangle_area_mm2": 0.0022418317738544464,
+      "signed_volume_mm3": 5288.477729688323,
+      "bounds_mm": {
+        "min": [
+          -33.98478317260742,
+          -33.99619674682617,
+          -4.064051798948398e-15
+        ],
+        "max": [
+          34.0,
+          33.99619674682617,
+          4.199999809265137
+        ],
+        "size": [
+          67.98478317260742,
+          67.99239349365234,
+          4.199999809265141
+        ]
+      },
+      "euler_characteristic": -8,
+      "closed_oriented_manifold": true,
+      "passes_print_mesh_checks": true
+    },
+    "magnet_retainer": {
+      "triangles": 2112,
+      "welded_vertices": 1050,
+      "unique_edges": 3168,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_edge_coordinates_mm": [],
+      "inconsistently_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "nonmanifold_vertices_by_link_cycle": 0,
+      "nonmanifold_vertex_coordinates_mm": [],
+      "connected_components_by_shared_edges": 1,
+      "component_triangle_counts": [
+        2112
+      ],
+      "minimum_triangle_area_mm2": 0.03350462931159763,
+      "signed_volume_mm3": 2841.3757957269495,
+      "bounds_mm": {
+        "min": [
+          -33.734893798828125,
+          -33.74622344970703,
+          0.0
+        ],
+        "max": [
+          33.75,
+          33.74622344970703,
+          0.800000011920929
+        ],
+        "size": [
+          67.48489379882812,
+          67.49244689941406,
+          0.800000011920929
+        ]
+      },
+      "euler_characteristic": -6,
+      "closed_oriented_manifold": true,
+      "passes_print_mesh_checks": true
+    },
+    "magnet_tray": {
+      "triangles": 14478,
+      "welded_vertices": 7233,
+      "unique_edges": 21717,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_edge_coordinates_mm": [],
+      "inconsistently_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "nonmanifold_vertices_by_link_cycle": 0,
+      "nonmanifold_vertex_coordinates_mm": [],
+      "connected_components_by_shared_edges": 1,
+      "component_triangle_counts": [
+        14478
+      ],
+      "minimum_triangle_area_mm2": 0.000809251507234876,
+      "signed_volume_mm3": 5740.305828968555,
+      "bounds_mm": {
+        "min": [
+          -33.98478317260742,
+          -33.99619674682617,
+          0.0
+        ],
+        "max": [
+          34.0,
+          33.99619674682617,
+          1.7999999523162842
+        ],
+        "size": [
+          67.98478317260742,
+          67.99239349365234,
+          1.7999999523162842
+        ]
+      },
+      "euler_characteristic": -6,
+      "closed_oriented_manifold": true,
+      "passes_print_mesh_checks": true
+    },
+    "main_body": {
+      "triangles": 13152,
+      "welded_vertices": 6558,
+      "unique_edges": 19728,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_edge_coordinates_mm": [],
+      "inconsistently_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "nonmanifold_vertices_by_link_cycle": 0,
+      "nonmanifold_vertex_coordinates_mm": [],
+      "connected_components_by_shared_edges": 1,
+      "component_triangle_counts": [
+        13152
+      ],
+      "minimum_triangle_area_mm2": 0.0003091618309554178,
+      "signed_volume_mm3": 21584.920646043724,
+      "bounds_mm": {
+        "min": [
+          -40.498023986816406,
+          -34.0,
+          0.0
+        ],
+        "max": [
+          34.0,
+          34.0,
+          25.200000762939453
+        ],
+        "size": [
+          74.4980239868164,
+          68.0,
+          25.200000762939453
+        ]
+      },
+      "euler_characteristic": -18,
+      "closed_oriented_manifold": true,
+      "passes_print_mesh_checks": true
+    },
+    "screen_gasket": {
+      "triangles": 840,
+      "welded_vertices": 420,
+      "unique_edges": 1260,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_edge_coordinates_mm": [],
+      "inconsistently_oriented_edges": 0,
+      "degenerate_faces": 0,
+      "nonmanifold_vertices_by_link_cycle": 0,
+      "nonmanifold_vertex_coordinates_mm": [],
+      "connected_components_by_shared_edges": 1,
+      "component_triangle_counts": [
+        840
+      ],
+      "minimum_triangle_area_mm2": 0.34701909817170956,
+      "signed_volume_mm3": 59.27787652536987,
+      "bounds_mm": {
+        "min": [
+          -23.9892578125,
+          -23.997314453125,
+          0.0
+        ],
+        "max": [
+          24.0,
+          23.997314453125,
+          0.5
+        ],
+        "size": [
+          47.9892578125,
+          47.99462890625,
+          0.5
+        ]
+      },
+      "euler_characteristic": 0,
+      "closed_oriented_manifold": true,
+      "passes_print_mesh_checks": true
+    }
+  },
+  "brep_validity": {
+    "main_body": true,
+    "front_bezel": true,
+    "magnet_tray": true,
+    "magnet_retainer": true,
+    "screen_gasket": true,
+    "fit_coupon": true
+  },
+  "intersections_mm3": {
+    "official_device / main_body": 0.0,
+    "official_device / front_bezel": 0.0,
+    "official_device / screen_gasket": 0.0,
+    "battery / main_body": 0.0,
+    "battery / front_bezel": 0.0,
+    "battery / official_device": 0.0,
+    "main_body / front_bezel": 0.0,
+    "main_body / magnet_tray": 0.0,
+    "main_body / magnet_retainer": 0.0,
+    "main_body / screen_gasket": 0.0,
+    "front_bezel / magnet_tray": 0.0,
+    "front_bezel / magnet_retainer": 0.0,
+    "front_bezel / screen_gasket": 0.0,
+    "magnet_tray / magnet_retainer": 0.0,
+    "magnet_tray / screen_gasket": 0.0,
+    "magnet_retainer / screen_gasket": 0.0
+  },
+  "minimum_distances_mm": {
+    "official_device / main_body": 0.0,
+    "official_device / front_bezel": 0.3434399290018238,
+    "official_device / screen_gasket": 0.0,
+    "battery / main_body": 0.3999999999999986,
+    "battery / front_bezel": 9.119916241129928,
+    "battery / official_device": 2.3125334006045013
+  },
+  "notes": [
+    "Zero-volume contact at the three M2 support planes is intentional; an interference requires positive volume.",
+    "The TPU gasket is modeled touching the screen at z=29.3 without compression. Physical sealing/compression and front-lip tolerances require prototype fitting.",
+    "The independent battery envelope uses the user-confirmed maximum 36 x 22 x 14 mm; lead routing and pouch swelling are not represented by a rigid cuboid.",
+    "STL topology checks weld coincident vertices to 0.00001 mm; no mesh repair is applied.",
+    "The official STEP includes TOUCH assembly labels despite being distributed from the non-touch product page; geometry comparison is documented separately."
+  ],
+  "elapsed_seconds": 1.187,
+  "device_translation_mm": [
+    0,
+    0,
+    29.8
+  ],
+  "battery_envelope_mm": {
+    "min": [
+      -11,
+      -18,
+      5.3
+    ],
+    "max": [
+      11,
+      18,
+      19.3
+    ],
+    "size": [
+      22,
+      36,
+      14
+    ]
+  },
+  "fastener_review": {
+    "board_screws": "M2 x 20 mm, length measured under head",
+    "head_seating_plane_z_mm": 4.699999999999999,
+    "screw_tip_z_mm": 24.7,
+    "metal_column_rear_plane_z_mm": 20.8,
+    "nominal_engagement_mm": 3.8999999999999986,
+    "metal_column_front_plane_z_mm": 26.3,
+    "tip_to_column_front_plane_mm": 1.6000000000000014,
+    "note": "The reference thread axis was independently checked as through. Verify physical screws, head height and actual insert threads before assembly."
+  },
+  "close_clearances_review": {
+    "battery_to_floor_nominal_mm": 0.5,
+    "battery_to_m2_support_min_xy_mm": 1.7300000000000004,
+    "pcb_support_to_metal_standoff_mm": 0.0,
+    "lcd_to_tpu_gasket_mm": 0.0,
+    "lcd_front_to_rigid_bezel_lip_z_mm": 0.5,
+    "usb_opening_min_z_clearance_to_j3_envelope_mm": 1.6199999999999974,
+    "nominal_lcd_outer_radius_to_socket_radial_clearance_mm": 0.3580249999999978,
+    "interpretation": "Intentional contacts have zero modeled clearance. The rail overlap repair reduces the Y end clearance to 0.4 mm while the X side clearance remains nominally 0.5 mm; the independent solid distance confirms a 0.4 mm minimum battery-to-body gap. Prototype fitting should verify the approximately 0.36 mm nominal screen socket radial gap, battery/foam clearances and actual USB plug head dimensions.",
+    "battery_to_side_rails_x_nominal_mm": 0.5,
+    "battery_to_end_rails_y_minimum_mm": 0.4
+  },
+  "passes_geometry_checks": true
+}

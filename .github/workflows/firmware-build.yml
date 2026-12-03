@@ -1,0 +1,75 @@
+name: Build ESP32-S3 Firmware
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'firmware/**'
+      - '.github/workflows/firmware-build.yml'
+  pull_request:
+    paths:
+      - 'firmware/**'
+      - '.github/workflows/firmware-build.yml'
+  release:
+    types: [ published ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-firmware:
+    name: Build ESP32-S3-LCD-1.85 Firmware
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cache PlatformIO
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.platformio/cache
+            ~/.platformio/packages
+            ~/.platformio/platforms
+          key: ${{ runner.os }}-pio-${{ hashFiles('firmware/platformio.ini') }}
+          restore-keys: |
+            ${{ runner.os }}-pio-
+
+      - name: Install PlatformIO Core
+        run: pip install --upgrade platformio
+
+      - name: Build ESP32-S3-LCD-1.85 firmware
+        working-directory: firmware
+        run: pio run -e esp32-s3-lcd-185
+
+      - name: Collect firmware binaries
+        working-directory: firmware
+        run: |
+          mkdir -p release-artifacts
+          cp .pio/build/esp32-s3-lcd-185/firmware.bin release-artifacts/motopod185-app.bin
+          if [ -f .pio/build/esp32-s3-lcd-185/motopod185-merged.bin ]; then
+            cp .pio/build/esp32-s3-lcd-185/motopod185-merged.bin release-artifacts/motopod185-merged.bin
+          fi
+          ls -lh release-artifacts/
+
+      - name: Upload Firmware Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: MotoPod-ESP32-S3-LCD-185-Firmware
+          path: firmware/release-artifacts/*.bin
+          retention-days: 30
+
+      - name: Attach Firmware to GitHub Release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: firmware/release-artifacts/*.bin

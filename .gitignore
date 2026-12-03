@@ -1,0 +1,38 @@
+# Python / CAD virtualenv
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# PlatformIO / ESP32 build artifacts
+firmware/.pio/
+firmware/.vscode/
+firmware/release-artifacts/
+
+# iOS / Xcode / CocoaPods generated artifacts
+ios-app/Pods/
+ios-app/build/
+ios-app/DerivedData/
+ios-app/*.xcodeproj/
+ios-app/*.xcworkspace/
+ios-app/Podfile.lock
+*.ipa
+*.xcarchive
+*.dSYM.zip
+*.dSYM
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+
+# Large regeneratable CAD caches & vendor reference downloads
+esp32-s3-lcd-185-enclosure/preview/*.blend
+esp32-s3-lcd-185-enclosure/esp32-enclosure-design-pack.zip
+esp32-s3-lcd-185-enclosure/reference/official-*
+esp32-s3-lcd-185-enclosure/reference/structure/
+esp32-s3-lcd-185-enclosure/reference/user-*
+
