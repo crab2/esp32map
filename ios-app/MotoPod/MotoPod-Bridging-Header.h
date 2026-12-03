@@ -1,7 +1,5 @@
 //
 // MotoPod-Bridging-Header.h
+// Exposes the thin Objective-C AMap adapter cleanly to Swift.
 //
-#import <AMapFoundationKit/AMapFoundationKit.h>
-#import <AMapNaviKit/AMapNaviKit.h>
-#import <AMapSearchKit/AMapSearchKit.h>
 #import "Navigation/AMapObjCBridge.h"

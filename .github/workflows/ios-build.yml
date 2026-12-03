@@ -86,7 +86,8 @@ jobs:
       - name: Build unsigned Release archive (iphoneos)
         working-directory: ios-app
         run: |
-          set -o pipefail
+          mkdir -p build
+          set +e
           xcodebuild archive \
             -workspace MotoPod.xcworkspace \
             -scheme MotoPod \
@@ -98,7 +99,18 @@ jobs:
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO \
-            AD_HOC_CODE_SIGNING_ALLOWED=YES
+            2>&1 | tee build/xcodebuild.log
+          STATUS=${PIPESTATUS[0]}
+          set -e
+          if [ "$STATUS" -ne 0 ]; then
+            echo "### Xcode Archive Failed (exit $STATUS)" >> "$GITHUB_STEP_SUMMARY"
+            echo '```text' >> "$GITHUB_STEP_SUMMARY"
+            grep -E "error:|fatal error:|Undefined symbol|ARCHIVE FAILED|ld: " build/xcodebuild.log | tail -n 40 | tee -a "$GITHUB_STEP_SUMMARY" | while IFS= read -r line; do
+              echo "::error::${line}"
+            done
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            exit "$STATUS"
+          fi
 
       - name: Package Unsigned IPA (for Sideloadly / AltStore / TrollStore)
         working-directory: ios-app

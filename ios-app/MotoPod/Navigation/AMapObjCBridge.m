@@ -347,7 +347,7 @@
 
 - (void)driveManager:(AMapNaviDriveManager *)driveManager updateNaviLocation:(nullable AMapNaviLocation *)naviLocation {
     if (!naviLocation) return;
-    self.snapshot.speedKmh = MAX(0, naviLocation.speed);
+    self.snapshot.speedKmh = MAX((NSInteger)0, naviLocation.speed);
     self.snapshot.headingDeg = naviLocation.heading;
     if (naviLocation.coordinate) {
         self.snapshot.latitude = naviLocation.coordinate.latitude;
@@ -438,7 +438,7 @@
 }
 
 - (void)driveManager:(AMapNaviDriveManager *)manager onUpdateNaviSpeedLimitSection:(NSInteger)speed {
-    self.snapshot.speedLimitKmh = MAX(0, speed);
+    self.snapshot.speedLimitKmh = MAX((NSInteger)0, speed);
     [self emitSnapshotWithChime:NO];
 }
 
