@@ -77,7 +77,7 @@ struct SettingsView: View {
                     HStack {
                         Text("高德 SDK")
                         Spacer()
-                        Text("AMapNavi-NO-IDFA 9.8.1")
+                        Text("AMapNavi-NO-IDFA 11.3.300")
                             .foregroundStyle(.secondary)
                     }
                 }

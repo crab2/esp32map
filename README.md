@@ -2,7 +2,7 @@
 
 基于 **Waveshare ESP32-S3-LCD-1.85（非触控圆屏，SKU 28511）** 打造的开源摩托车磁吸仪表/导航终端，包含：
 
-- **`ios-app/`**：Apple iOS 伴侣应用（SwiftUI + **高德地图导航 SDK `AMapNavi-NO-IDFA` 9.8.1** + **Apple MapKit 兜底** + **内置零配置桌面模拟骑行** + CoreBluetooth 锁屏后台推送）
+- **`ios-app/`**：Apple iOS 伴侣应用（SwiftUI + **高德地图导航 SDK `AMapNavi-NO-IDFA` 11.3.300** + **Apple MapKit 兜底** + **内置零配置桌面模拟骑行** + CoreBluetooth 锁屏后台推送）
 - **`firmware/`**：ESP32-S3-LCD-1.85 PlatformIO 固件（ST77916 QSPI 双玻璃版本自适应驱动 + TCA9554 + QMI8658 倾角仪 + PCF85063 硬件时钟 + PCM5101 转向提示音 + NimBLE + LVGL 360×360 圆屏座舱 + 3,885 字 SIL OFL 中文路名字库）
 - **`esp32-s3-lcd-185-enclosure/`**：Ø68mm 磁吸可打印 3D 外壳（STEP / STL / 参数化脚本 / 干涉校验）
 - **`protocol/`**：iPhone ↔ ESP32 低功耗蓝牙二进制通信协议规范
@@ -61,7 +61,7 @@ flowchart LR
 
 ### 2. Apple iOS 伴侣应用 (`ios-app/`)
 - **高德导航 SDK 深度集成**：
-  - 使用 `AMapNavi-NO-IDFA` 9.8.1 + `AMapSearch-NO-IDFA` 9.8.1（无 IDFA，完整隐私合规前置调用）。
+  - 使用 `AMapNavi-NO-IDFA` 11.3.300 + `AMapSearch-NO-IDFA` 9.8.1（无 IDFA，完整隐私合规前置调用）。
   - 支持直接唤起**高德官方全屏导航组件**（路线选择、实时路况、语音播报），同时通过 `AMapNaviDriveDataRepresentable` 自动将转向箭头、下一路口距离、中文路名、车道引导、电子眼/限速与车头朝上矢量路线推送至圆屏。
   - 支持**摩托车配置（排量/车牌/避高速）**；若个人高德 Key 未开通商用摩托车算路权限，自动平滑回退为「避高速驾车」算路。
 - **开箱即用无需硬编码密钥**：公开仓库不包含任何高德 API Key。用户下载 GitHub Actions 打包的 `.ipa` 后，可在 App 内「设置」页随时粘贴自己的高德 iOS Key，也可直接切换 Apple MapKit 或点击「内置模拟骑行」3 秒联调圆屏。

@@ -2,8 +2,8 @@ platform :ios, '16.0'
 use_frameworks! :linkage => :static
 
 target 'MotoPod' do
-  # AutoNavi (AMap) Navigation SDK (includes 3D Map & Foundation, IDFA-free)
-  pod 'AMapNavi-NO-IDFA', '9.8.1'
+  # AutoNavi (AMap) Navigation SDK 11.x (Xcode 16 compatible, includes 3D Map & Foundation, IDFA-free)
+  pod 'AMapNavi-NO-IDFA', '11.3.300'
   # AutoNavi (AMap) Search SDK for POI search & input autocomplete
   pod 'AMapSearch-NO-IDFA', '9.8.1'
 end

@@ -5,7 +5,7 @@
 ## 依赖架构
 - **XcodeGen** (`project.yml`)：跨平台声明式生成 Xcode 工程，零 `.pbxproj` 合并冲突。
 - **CocoaPods** (`Podfile`)：
-  - `AMapNavi-NO-IDFA` (`9.8.1`)：高德导航 SDK（内置 3D 地图与 Foundation，无 IDFA）
+  - `AMapNavi-NO-IDFA` (`11.3.300`)：高德导航 SDK（内置 3D 地图与 Foundation，无 IDFA，适配 Xcode 16）
   - `AMapSearch-NO-IDFA` (`9.8.1`)：高德 POI 与关键字搜索 SDK
 - **Apple 原生框架**：`SwiftUI`、`CoreBluetooth`（支持后台状态恢复与锁屏同步）、`MapKit` / `CoreLocation`（无高德 Key 时的兜底导航）。
 
